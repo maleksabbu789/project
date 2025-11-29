@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<head>
+</head>
+<body>
+     <script>
+         document.getElementsById("btn").addEventListener("submit",function(event){
+           event.preventDefault();
+           alert("Submitted!");
+           });
+     </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+document.querySelector('form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    alert(Thanks for contacting us, ${name}! We will reach you at ${email}.);
+});
